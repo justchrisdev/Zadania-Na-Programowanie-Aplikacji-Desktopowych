@@ -1,0 +1,20 @@
+﻿<Window x:Class="KrzysztofBasiuraZad1WPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:KrzysztofBasiuraZad1WPF"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <StackPanel Margin="20">
+            <TextBlock Text="Rezerwacja Kinowa" FontSize="20" HorizontalAlignment="Center" Margin="0,0,0,10"/>
+            <TextBox x:Name="TxtKlient" Margin="0,5" Tag="Imię i Nazwisko"/>
+
+            <UniformGrid x:Name="GridMiejsc" Rows="5" Columns="5" Width="250" Height="250" Margin="10">
+            </UniformGrid>
+
+            <Button Content="Rezerwuj" Click="BtnRezerwuj_Click" Height="30" Width="100" Margin="10"/>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,184 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VisualStudioProjects\\repos\\KrzysztofBasiuraZad1OOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A3A439AF-DC06-4ADF-B41B-CB2823C4831D}|KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP.csproj|d:\\visualstudioprojects\\repos\\krzysztofbasiurazad1oop\\krzysztofbasiurazad1oop\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3A439AF-DC06-4ADF-B41B-CB2823C4831D}|KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP.csproj|solutionrelative:krzysztofbasiurazad1oop\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3A439AF-DC06-4ADF-B41B-CB2823C4831D}|KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP.csproj|d:\\visualstudioprojects\\repos\\krzysztofbasiurazad1oop\\krzysztofbasiurazad1oop\\models\\pracownik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3A439AF-DC06-4ADF-B41B-CB2823C4831D}|KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP.csproj|solutionrelative:krzysztofbasiurazad1oop\\models\\pracownik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3A439AF-DC06-4ADF-B41B-CB2823C4831D}|KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP.csproj|d:\\visualstudioprojects\\repos\\krzysztofbasiurazad1oop\\krzysztofbasiurazad1oop\\models\\programista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3A439AF-DC06-4ADF-B41B-CB2823C4831D}|KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP.csproj|solutionrelative:krzysztofbasiurazad1oop\\models\\programista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3A439AF-DC06-4ADF-B41B-CB2823C4831D}|KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP.csproj|d:\\visualstudioprojects\\repos\\krzysztofbasiurazad1oop\\krzysztofbasiurazad1oop\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3A439AF-DC06-4ADF-B41B-CB2823C4831D}|KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP.csproj|solutionrelative:krzysztofbasiurazad1oop\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3A439AF-DC06-4ADF-B41B-CB2823C4831D}|KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP.csproj|d:\\visualstudioprojects\\repos\\krzysztofbasiurazad1oop\\krzysztofbasiurazad1oop\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3A439AF-DC06-4ADF-B41B-CB2823C4831D}|KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP.csproj|solutionrelative:krzysztofbasiurazad1oop\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3A439AF-DC06-4ADF-B41B-CB2823C4831D}|KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP.csproj|d:\\visualstudioprojects\\repos\\krzysztofbasiurazad1oop\\krzysztofbasiurazad1oop\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A3A439AF-DC06-4ADF-B41B-CB2823C4831D}|KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP.csproj|solutionrelative:krzysztofbasiurazad1oop\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3A439AF-DC06-4ADF-B41B-CB2823C4831D}|KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP.csproj|d:\\visualstudioprojects\\repos\\krzysztofbasiurazad1oop\\krzysztofbasiurazad1oop\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3A439AF-DC06-4ADF-B41B-CB2823C4831D}|KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP.csproj|solutionrelative:krzysztofbasiurazad1oop\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3A439AF-DC06-4ADF-B41B-CB2823C4831D}|KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP.csproj|d:\\visualstudioprojects\\repos\\krzysztofbasiurazad1oop\\krzysztofbasiurazad1oop\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A3A439AF-DC06-4ADF-B41B-CB2823C4831D}|KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP.csproj|solutionrelative:krzysztofbasiurazad1oop\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "D:\\VisualStudioProjects\\repos\\KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP\\Models\\Manager.cs",
+              "RelativeDocumentMoniker": "KrzysztofBasiuraZad1OOP\\Models\\Manager.cs",
+              "ToolTip": "D:\\VisualStudioProjects\\repos\\KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP\\Models\\Manager.cs",
+              "RelativeToolTip": "KrzysztofBasiuraZad1OOP\\Models\\Manager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T20:00:42.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Programista.cs",
+              "DocumentMoniker": "D:\\VisualStudioProjects\\repos\\KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP\\Models\\Programista.cs",
+              "RelativeDocumentMoniker": "KrzysztofBasiuraZad1OOP\\Models\\Programista.cs",
+              "ToolTip": "D:\\VisualStudioProjects\\repos\\KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP\\Models\\Programista.cs",
+              "RelativeToolTip": "KrzysztofBasiuraZad1OOP\\Models\\Programista.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:56:04.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Pracownik.cs",
+              "DocumentMoniker": "D:\\VisualStudioProjects\\repos\\KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP\\Models\\Pracownik.cs",
+              "RelativeDocumentMoniker": "KrzysztofBasiuraZad1OOP\\Models\\Pracownik.cs",
+              "ToolTip": "D:\\VisualStudioProjects\\repos\\KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP\\Models\\Pracownik.cs",
+              "RelativeToolTip": "KrzysztofBasiuraZad1OOP\\Models\\Pracownik.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:52:42.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\VisualStudioProjects\\repos\\KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP\\App.xaml.cs",
+              "RelativeDocumentMoniker": "KrzysztofBasiuraZad1OOP\\App.xaml.cs",
+              "ToolTip": "D:\\VisualStudioProjects\\repos\\KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP\\App.xaml.cs",
+              "RelativeToolTip": "KrzysztofBasiuraZad1OOP\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:51:24.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\VisualStudioProjects\\repos\\KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "KrzysztofBasiuraZad1OOP\\MainWindow.xaml",
+              "ToolTip": "D:\\VisualStudioProjects\\repos\\KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP\\MainWindow.xaml",
+              "RelativeToolTip": "KrzysztofBasiuraZad1OOP\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-27T19:48:58.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\VisualStudioProjects\\repos\\KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KrzysztofBasiuraZad1OOP\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\VisualStudioProjects\\repos\\KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP\\MainWindow.xaml.cs*",
+              "RelativeToolTip": "KrzysztofBasiuraZad1OOP\\MainWindow.xaml.cs*",
+              "ViewState": "AgIAABMAAAAAAAAAAAAmwC8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:48:56.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\VisualStudioProjects\\repos\\KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "KrzysztofBasiuraZad1OOP\\AssemblyInfo.cs",
+              "ToolTip": "D:\\VisualStudioProjects\\repos\\KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP\\AssemblyInfo.cs",
+              "RelativeToolTip": "KrzysztofBasiuraZad1OOP\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:50:58.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\VisualStudioProjects\\repos\\KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP\\App.xaml",
+              "RelativeDocumentMoniker": "KrzysztofBasiuraZad1OOP\\App.xaml",
+              "ToolTip": "D:\\VisualStudioProjects\\repos\\KrzysztofBasiuraZad1OOP\\KrzysztofBasiuraZad1OOP\\App.xaml",
+              "RelativeToolTip": "KrzysztofBasiuraZad1OOP\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-27T20:32:02.39Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1554,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
